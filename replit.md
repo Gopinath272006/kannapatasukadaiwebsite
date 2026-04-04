@@ -16,6 +16,20 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## TSDD Eclat — Luxury Fashion Website
+
+- **Artifact**: `artifacts/tsdd-eclat` (React + Vite, previewPath `/`)
+- **Theme**: Blush `#F7F1EE`, rose-gold `#B47A67`/`#C8927D`, text `#8E5E4F`
+- **Fonts**: Playfair Display (serif headings) + Jost (sans body)
+- **Routing**: wouter with Switch/Route
+- **State**: CartContext + WishlistContext; cart persisted in `localStorage`
+- **Checkout flow**: `/checkout` → `/payment` → `/order-confirmation`
+  - Checkout info saved to `sessionStorage('eclat_checkout')`
+  - Order details saved to `sessionStorage('eclat_order')`
+  - Cart cleared on successful payment
+- **Pages**: Home, Shop, ProductDetail, Collections, CollectionDetail, Lookbook, About, Journal, Contact, FAQ, SizeGuide, Checkout, Payment, OrderConfirmation
+- **Mobile**: BottomNav (`md:hidden`), desktop full Navbar with mega menu
+
 ## Key Commands
 
 - `pnpm run typecheck` — full typecheck across all packages

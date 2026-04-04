@@ -1,10 +1,11 @@
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, Minus, Plus, ShoppingBag } from 'lucide-react';
+import { X, Minus, Plus, ShoppingBag, Lock } from 'lucide-react';
 import { useCart } from '@/context/CartContext';
-import { Link } from 'wouter';
+import { Link, useLocation } from 'wouter';
 
 export default function CartDrawer() {
   const { isCartOpen, setIsCartOpen, items, updateQuantity, removeFromCart, cartTotal } = useCart();
+  const [, setLocation] = useLocation();
 
   return (
     <AnimatePresence>
@@ -96,7 +97,12 @@ export default function CartDrawer() {
                   <span className="font-serif text-2xl">${cartTotal}</span>
                 </div>
                 <p className="text-sm text-muted-foreground mb-6">Shipping and taxes calculated at checkout.</p>
-                <button className="w-full py-4 bg-foreground text-background text-sm tracking-widest uppercase hover:bg-foreground/90 transition-colors">
+                <button
+                  data-testid="button-checkout"
+                  onClick={() => { setIsCartOpen(false); setLocation('/checkout'); }}
+                  className="w-full py-4 bg-[#B47A67] text-white text-sm tracking-widest uppercase hover:bg-[#A86F5C] transition-colors flex items-center justify-center gap-2"
+                >
+                  <Lock className="w-4 h-4" />
                   Proceed to Checkout
                 </button>
               </div>

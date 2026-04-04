@@ -18,6 +18,9 @@ import Journal from "@/pages/Journal";
 import Contact from "@/pages/Contact";
 import FAQ from "@/pages/FAQ";
 import SizeGuide from "@/pages/SizeGuide";
+import Checkout from "@/pages/Checkout";
+import Payment from "@/pages/Payment";
+import OrderConfirmation from "@/pages/OrderConfirmation";
 import NotFound from "@/pages/not-found";
 
 const queryClient = new QueryClient();
@@ -37,6 +40,9 @@ function Router() {
       <Route path="/contact" component={Contact} />
       <Route path="/faq" component={FAQ} />
       <Route path="/size-guide" component={SizeGuide} />
+      <Route path="/checkout" component={Checkout} />
+      <Route path="/payment" component={Payment} />
+      <Route path="/order-confirmation" component={OrderConfirmation} />
       <Route component={NotFound} />
     </Switch>
   );
