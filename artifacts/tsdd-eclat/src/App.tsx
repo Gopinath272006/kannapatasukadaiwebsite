@@ -5,6 +5,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { CartProvider } from "@/context/CartContext";
 import { WishlistProvider } from "@/context/WishlistContext";
 import { ScrollToTop } from "@/components/layout/ScrollToTop";
+import BottomNav from "@/components/layout/BottomNav";
 
 import Home from "@/pages/Home";
 import Shop from "@/pages/Shop";
@@ -49,7 +50,11 @@ function App() {
           <TooltipProvider>
             <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
               <ScrollToTop />
-              <Router />
+              {/* Add pb-16 on mobile to prevent content hiding behind bottom nav */}
+              <div className="pb-16 md:pb-0">
+                <Router />
+              </div>
+              <BottomNav />
             </WouterRouter>
             <Toaster />
           </TooltipProvider>
