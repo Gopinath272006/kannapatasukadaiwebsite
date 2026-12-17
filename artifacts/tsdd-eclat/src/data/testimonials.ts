@@ -3,7 +3,7 @@ export const testimonials = [
     id: "t1",
     name: "Eleanor V.",
     rating: 5,
-    text: "The Aurelia slip dress is an absolute dream. The silk drapes beautifully and makes me feel effortlessly elegant. TSDD Eclat has truly mastered the art of feminine tailoring."
+    text: "The Premium Sky Shot is an absolute dream. The colors burst beautifully and makes me feel effortlessly elegant. Kannan Pattasu Kadai has truly mastered the art of firework crafting."
   },
   {
     id: "t2",
@@ -15,12 +15,12 @@ export const testimonials = [
     id: "t3",
     name: "Claire D.",
     rating: 5,
-    text: "Investing in the Colette coat was the best decision I've made this season. It instantly elevates any outfit, from jeans to evening gowns."
+    text: "Investing in the Colette coat was the best decision I've made this season. It instantly elevates any gift box, from jeans to evening gowns."
   },
   {
     id: "t4",
     name: "Isabelle T.",
     rating: 5,
-    text: "The attention to detail in every piece is astounding. From the stitching to the fabric choices, TSDD Eclat delivers true luxury."
+    text: "The attention to detail in every piece is astounding. From the packaging to the material choices, Kannan Pattasu Kadai delivers true luxury."
   }
 ];

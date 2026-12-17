@@ -47,3 +47,16 @@ Thumbs.db
 # Replit
 .cache/
 .local/
+
+# Local secrets — never commit real keys. Share .env.example instead.
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+!**/.env.example
+
+# Local editor/scratch artifacts
+*.code-workspace
+artifacts/tsdd-eclat/restore.cjs
+artifacts/tsdd-eclat/restore.js

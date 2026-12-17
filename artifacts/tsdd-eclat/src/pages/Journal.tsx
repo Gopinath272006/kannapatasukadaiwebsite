@@ -15,7 +15,7 @@ export default function Journal() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
               {
-                title: "The Art of the Capsule Wardrobe",
+                title: "The Art of the Capsule Celebration",
                 category: "Style Guide",
                 image: "/images/collection-daily.png",
                 date: "Oct 12, 2023"
@@ -29,7 +29,7 @@ export default function Journal() {
               {
                 title: "A Weekend in Paris",
                 category: "Lifestyle",
-                image: "/images/lookbook-hero.png",
+                image: "/images/catalog-hero.png",
                 date: "Sep 15, 2023"
               },
               {

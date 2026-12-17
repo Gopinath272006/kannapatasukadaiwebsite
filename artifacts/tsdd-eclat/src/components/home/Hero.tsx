@@ -20,7 +20,7 @@ export default function Hero() {
       >
         <img 
           src="/images/hero.png" 
-          alt="TSDD Eclat Editorial" 
+          alt="Kannan Pattasu Kadai Editorial" 
           className="w-full h-full object-cover object-center"
         />
         <div className="absolute inset-0 bg-black/20" />

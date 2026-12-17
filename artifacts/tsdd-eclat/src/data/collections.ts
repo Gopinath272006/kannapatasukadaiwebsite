@@ -3,7 +3,7 @@ export const collections = [
     id: "c1",
     name: "Evening Reverie",
     slug: "evening-reverie",
-    description: "Liquid silks, dramatic silhouettes, and effortless glamour for nights to remember.",
+    description: "Liquid silks, dramatic sparkles, and effortless glamour for nights to remember.",
     image: "/images/collection-evening.png"
   },
   {
@@ -22,8 +22,8 @@ export const collections = [
   },
   {
     id: "c4",
-    name: "Statement Silhouettes",
-    slug: "statement-silhouettes",
+    name: "Statement Sparkles",
+    slug: "statement-sparkles",
     description: "Architectural tailoring and bold shapes that command the room.",
     image: "/images/collection-statement.png"
   }

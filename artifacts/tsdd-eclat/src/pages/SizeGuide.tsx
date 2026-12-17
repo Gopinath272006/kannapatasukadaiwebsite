@@ -9,7 +9,7 @@ export default function SizeGuide() {
         <div className="container mx-auto px-4 md:px-8 max-w-4xl">
           <div className="text-center mb-16">
             <h1 className="font-serif text-4xl md:text-5xl mb-6">Size Guide</h1>
-            <p className="text-muted-foreground">Find your perfect fit. Our garments are designed to offer a balance of tailored structure and effortless drape.</p>
+            <p className="text-muted-foreground">Find your perfect fit. Our crackers are designed to offer a balance of crafted structure and effortless drape.</p>
           </div>
 
           <div className="bg-card p-8 md:p-12 rounded-sm border border-border">

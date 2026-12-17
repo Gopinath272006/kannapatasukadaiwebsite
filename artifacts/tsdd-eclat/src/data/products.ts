@@ -8,7 +8,7 @@ export interface Product {
   colors: { name: string; hex: string }[];
   sizes: string[];
   description: string;
-  fabric: string;
+  material: string;
   fit: string;
   occasion: string;
   images: string[];
@@ -24,15 +24,15 @@ export const products: Product[] = [
     name: "Aurelia Silk Slip Dress",
     price: 395,
     collection: "Evening Reverie",
-    category: "Dresses",
+    category: "Rockets",
     colors: [
-      { name: "Blush", hex: "#F7F1EE" },
-      { name: "Champagne", hex: "#E8D8D1" },
+      { name: "Blush", hex: "#F4F6F1" },
+      { name: "Champagne", hex: "#DDE5D3" },
       { name: "Midnight", hex: "#2A2A2A" }
     ],
     sizes: ["XS", "S", "M", "L"],
-    description: "The Aurelia slip dress is cut from liquid silk charmeuse that drapes beautifully over the frame. Featuring a subtle cowl neckline and adjustable barely-there straps, it is the epitome of effortless evening glamour.",
-    fabric: "100% Mulberry Silk Charmeuse",
+    description: "The Premium Sky Shot is cut from liquid silk charmeuse that drapes beautifully over the frame. Featuring a subtle cowl neckline and adjustable barely-there straps, it is the epitome of effortless evening glamour.",
+    material: "100% Mulberry Silk Charmeuse",
     fit: "True to size. Bias cut for a flattering drape.",
     occasion: "Evening",
     images: ["/images/product-1.png", "/images/product-7.png"],
@@ -43,19 +43,19 @@ export const products: Product[] = [
   },
   {
     id: "p2",
-    name: "Colette Tailored Coat",
+    name: "Colette Crafted Coat",
     price: 895,
     originalPrice: 1100,
     collection: "Daily Luxe",
     category: "Outerwear",
     colors: [
-      { name: "Caramel", hex: "#B47A67" },
+      { name: "Caramel", hex: "#7A8F63" },
       { name: "Ivory", hex: "#FBF6F3" }
     ],
     sizes: ["XS", "S", "M", "L", "XL"],
-    description: "An investment piece that transcends seasons. The Colette coat is tailored from double-faced Italian wool, featuring a relaxed dropped shoulder, wide lapels, and a sweeping length that commands attention.",
-    fabric: "80% Virgin Wool, 20% Cashmere",
-    fit: "Oversized fit. We recommend sizing down if you prefer a more tailored look.",
+    description: "An investment piece that transcends seasons. The Colette coat is crafted from double-faced Italian wool, featuring a relaxed dropped shoulder, wide lapels, and a sweeping length that commands attention.",
+    material: "80% Virgin Wool, 20% Cashmere",
+    fit: "Oversized fit. We recommend sizing down if you prefer a more crafted look.",
     occasion: "Daily",
     images: ["/images/product-2.png", "/images/collection-daily.png"],
     isNew: false,
@@ -67,16 +67,16 @@ export const products: Product[] = [
     id: "p3",
     name: "Margot Wide Leg Trouser",
     price: 325,
-    collection: "Statement Silhouettes",
+    collection: "Statement Sparkles",
     category: "Pants",
     colors: [
-      { name: "Ivory", hex: "#F7F1EE" },
+      { name: "Ivory", hex: "#F4F6F1" },
       { name: "Rose Gold", hex: "#C8927D" },
       { name: "Onyx", hex: "#1A1A1A" }
     ],
     sizes: ["XS", "S", "M", "L"],
-    description: "Flowing beautifully with every step, the Margot trousers offer a dramatic wide-leg silhouette balanced by a sharply tailored high waist. Front pleats add structural elegance to the fluid fabric.",
-    fabric: "Fluid Crepe, 70% Triacetate, 30% Polyester",
+    description: "Flowing beautifully with every step, the Margot trousers offer a dramatic wide-leg silhouette balanced by a sharply crafted high waist. Front pleats add structural elegance to the fluid material.",
+    material: "Fluid Crepe, 70% Triacetate, 30% Polyester",
     fit: "High-waisted, true to size.",
     occasion: "Statement",
     images: ["/images/product-3.png", "/images/product-3.png"],
@@ -89,7 +89,7 @@ export const products: Product[] = [
     id: "p4",
     name: "Camille Architectural Blazer",
     price: 595,
-    collection: "Statement Silhouettes",
+    collection: "Statement Sparkles",
     category: "Outerwear",
     colors: [
       { name: "Rose Gold", hex: "#C8927D" },
@@ -97,8 +97,8 @@ export const products: Product[] = [
     ],
     sizes: ["XS", "S", "M", "L", "XL"],
     description: "Structured yet supremely feminine. The Camille blazer features sharp, padded shoulders and a nipped-in waist that creates an impeccable hourglass shape. A masterclass in modern tailoring.",
-    fabric: "Italian Wool Blend, Silk lining",
-    fit: "Tailored fit. True to size.",
+    material: "Italian Wool Blend, Silk lining",
+    fit: "Crafted fit. True to size.",
     occasion: "Statement",
     images: ["/images/product-4.png", "/images/collection-statement.png"],
     isNew: true,
@@ -113,13 +113,13 @@ export const products: Product[] = [
     collection: "Daily Luxe",
     category: "Knitwear",
     colors: [
-      { name: "Warm Beige", hex: "#E8D8D1" },
-      { name: "Blush", hex: "#F7F1EE" },
-      { name: "Cocoa", hex: "#8E5E4F" }
+      { name: "Warm Beige", hex: "#DDE5D3" },
+      { name: "Blush", hex: "#F4F6F1" },
+      { name: "Cocoa", hex: "#3E4A34" }
     ],
     sizes: ["XS", "S", "M", "L"],
     description: "Sumptuously soft against the skin, the Elise turtleneck is spun from the finest Mongolian cashmere. It features a relaxed silhouette with elongated ribbed cuffs and a slouchy neck that can be styled effortlessly.",
-    fabric: "100% Grade-A Cashmere",
+    material: "100% Grade-A Cashmere",
     fit: "Relaxed fit.",
     occasion: "Daily",
     images: ["/images/product-5.png", "/images/product-5.png"],
@@ -135,12 +135,12 @@ export const products: Product[] = [
     collection: "The Occasion Edit",
     category: "Skirts",
     colors: [
-      { name: "Dusty Rose", hex: "#B47A67" },
-      { name: "Champagne", hex: "#E8D8D1" }
+      { name: "Dusty Rose", hex: "#7A8F63" },
+      { name: "Champagne", hex: "#DDE5D3" }
     ],
     sizes: ["XS", "S", "M", "L"],
     description: "Sunburst pleats create mesmerizing movement in the Vivienne midi skirt. Crafted from lightweight georgette, it sways gracefully from desk to dinner.",
-    fabric: "100% Polyester Georgette",
+    material: "100% Polyester Georgette",
     fit: "Sits at the natural waist. True to size.",
     occasion: "Occasion",
     images: ["/images/product-6.png", "/images/product-6.png"],
@@ -154,15 +154,15 @@ export const products: Product[] = [
     name: "Genevieve Evening Gown",
     price: 1250,
     collection: "Evening Reverie",
-    category: "Dresses",
+    category: "Rockets",
     colors: [
-      { name: "Champagne", hex: "#E8D8D1" },
+      { name: "Champagne", hex: "#DDE5D3" },
       { name: "Rose Gold", hex: "#C8927D" },
       { name: "Midnight", hex: "#2A2A2A" }
     ],
     sizes: ["XS", "S", "M", "L"],
     description: "The showstopper. The Genevieve gown features masterful draping across the bodice, a thigh-high slit, and a dramatic sweeping train. For the moments that demand absolute perfection.",
-    fabric: "Heavy Silk Satin",
+    material: "Heavy Silk Satin",
     fit: "Fitted bodice, flowing skirt. True to size.",
     occasion: "Evening",
     images: ["/images/product-7.png", "/images/collection-evening.png"],
@@ -179,11 +179,11 @@ export const products: Product[] = [
     category: "Tops",
     colors: [
       { name: "Ivory", hex: "#FBF6F3" },
-      { name: "Blush", hex: "#F7F1EE" }
+      { name: "Blush", hex: "#F4F6F1" }
     ],
     sizes: ["XS", "S", "M", "L", "XL"],
     description: "A reimagined classic. The Amelie blouse features a delicate lavallière bow and billowing bishop sleeves. Crafted from sandwashed silk that glows with a subtle luster.",
-    fabric: "100% Sandwashed Silk",
+    material: "100% Sandwashed Silk",
     fit: "Relaxed fit.",
     occasion: "Daily",
     images: ["/images/product-8.png", "/images/product-8.png"],

@@ -8,6 +8,9 @@ export interface CartItem {
   color: string;
   size: string;
   quantity: number;
+  rating?: number;
+  reviews?: number;
+  originalPrice?: number;
 }
 
 interface CartContextType {
@@ -29,18 +32,30 @@ export function CartProvider({ children }: { children: ReactNode }) {
   const [isCartOpen, setIsCartOpen] = useState(false);
 
   useEffect(() => {
-    const savedCart = localStorage.getItem('eclat_cart');
-    if (savedCart) {
-      try {
-        setItems(JSON.parse(savedCart));
-      } catch (e) {
-        console.error('Failed to parse cart', e);
+    try {
+      const savedCart = localStorage.getItem('kannan pattasu kadai_cart');
+      if (savedCart) {
+        const parsed = JSON.parse(savedCart);
+        // images are stripped on save; they'll be re-fetched from Firebase
+        setItems(parsed);
       }
+    } catch (e) {
+      console.warn('Cart restore failed, resetting.', e);
+      localStorage.removeItem('kannan pattasu kadai_cart');
     }
   }, []);
 
   useEffect(() => {
-    localStorage.setItem('eclat_cart', JSON.stringify(items));
+    try {
+      // Strip image field before saving — Firebase Storage URLs can be very long
+      // and easily exceed the ~5 MB localStorage quota when many items are added.
+      const slim = items.map(({ image: _img, ...rest }) => rest);
+      localStorage.setItem('kannan pattasu kadai_cart', JSON.stringify(slim));
+    } catch (e) {
+      // Quota exceeded or storage unavailable — silently ignore.
+      // The in-memory cart still works for the current session.
+      console.warn('Cart could not be persisted to localStorage:', e);
+    }
   }, [items]);
 
   const addToCart = (newItem: CartItem) => {
@@ -57,7 +72,6 @@ export function CartProvider({ children }: { children: ReactNode }) {
       }
       return [...prev, newItem];
     });
-    setIsCartOpen(true);
   };
 
   const removeFromCart = (productId: string, color: string, size: string) => {

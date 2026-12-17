@@ -57,8 +57,8 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 className="font-medium mb-1">Client Services</h3>
-                    <p className="text-muted-foreground text-sm mb-1">For general inquiries and styling advice.</p>
-                    <a href="mailto:concierge@tsdd-eclat.com" className="text-foreground hover:text-primary transition-colors text-sm">concierge@tsdd-eclat.com</a>
+                    <p className="text-muted-foreground text-sm mb-1">For general inquiries and celebrating advice.</p>
+                    <a href="mailto:concierge@tsdd-kannan pattasu kadai.com" className="text-foreground hover:text-primary transition-colors text-sm">concierge@tsdd-kannan pattasu kadai.com</a>
                   </div>
                 </div>
                 
@@ -91,10 +91,10 @@ export default function Contact() {
               <div className="mt-12 p-8 bg-card rounded-sm">
                 <h3 className="font-serif text-xl mb-4">Press & Wholesale</h3>
                 <p className="text-sm text-muted-foreground mb-4 leading-relaxed">
-                  For press inquiries, please contact <a href="mailto:press@tsdd-eclat.com" className="text-foreground border-b border-foreground hover:text-primary hover:border-primary transition-colors">press@tsdd-eclat.com</a>
+                  For press inquiries, please contact <a href="mailto:press@tsdd-kannan pattasu kadai.com" className="text-foreground border-b border-foreground hover:text-primary hover:border-primary transition-colors">press@tsdd-kannan pattasu kadai.com</a>
                 </p>
                 <p className="text-sm text-muted-foreground leading-relaxed">
-                  For wholesale inquiries, please contact <a href="mailto:wholesale@tsdd-eclat.com" className="text-foreground border-b border-foreground hover:text-primary hover:border-primary transition-colors">wholesale@tsdd-eclat.com</a>
+                  For wholesale inquiries, please contact <a href="mailto:wholesale@tsdd-kannan pattasu kadai.com" className="text-foreground border-b border-foreground hover:text-primary hover:border-primary transition-colors">wholesale@tsdd-kannan pattasu kadai.com</a>
                 </p>
               </div>
             </div>

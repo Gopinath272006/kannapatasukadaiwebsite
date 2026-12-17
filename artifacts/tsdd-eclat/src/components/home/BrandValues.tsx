@@ -23,8 +23,8 @@ export default function BrandValues() {
     },
     {
       icon: <HeartHandshake className="w-8 h-8 stroke-1" />,
-      title: "Women First",
-      description: "Designed by women, for women. We understand the nuances of the female form and the demands of modern life."
+      title: "Families First",
+      description: "Designed by families, for families. We understand the nuances of the female form and the demands of modern life."
     }
   ];
 

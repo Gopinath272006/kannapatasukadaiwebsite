@@ -49,7 +49,7 @@ export default function FAQ() {
                 <AccordionItem value="item-4">
                   <AccordionTrigger className="text-left font-medium">What is your return policy?</AccordionTrigger>
                   <AccordionContent className="text-muted-foreground leading-relaxed">
-                    We accept returns within 14 days of delivery for a full refund. Items must be unworn, unwashed, and have all original tags attached. Evening gowns and tailored pieces must have the security ribbon intact.
+                    We accept returns within 14 days of delivery for a full refund. Items must be unworn, unwashed, and have all original tags attached. Evening gowns and crafted pieces must have the security ribbon intact.
                   </AccordionContent>
                 </AccordionItem>
                 <AccordionItem value="item-5">
@@ -67,11 +67,11 @@ export default function FAQ() {
                 <AccordionItem value="item-6">
                   <AccordionTrigger className="text-left font-medium">How do I find my correct size?</AccordionTrigger>
                   <AccordionContent className="text-muted-foreground leading-relaxed">
-                    Our garments are designed to fit true to size according to standard US sizing. We recommend consulting our comprehensive Size Guide on each product page, which includes exact garment measurements. If you are between sizes, we generally recommend sizing up for a more relaxed fit.
+                    Our crackers are designed to fit true to size according to standard US sizing. We recommend consulting our comprehensive Size Guide on each product page, which includes exact garment measurements. If you are between sizes, we generally recommend sizing up for a more relaxed fit.
                   </AccordionContent>
                 </AccordionItem>
                 <AccordionItem value="item-7">
-                  <AccordionTrigger className="text-left font-medium">How should I care for my silk garments?</AccordionTrigger>
+                  <AccordionTrigger className="text-left font-medium">How should I care for my silk crackers?</AccordionTrigger>
                   <AccordionContent className="text-muted-foreground leading-relaxed">
                     We recommend professional dry cleaning for all our silk pieces to maintain their luster and drape. If hand washing is necessary, use a specialized silk detergent in cold water, do not wring or twist, and lay flat to dry away from direct sunlight.
                   </AccordionContent>

@@ -31,7 +31,7 @@ export default function Testimonials() {
           className="text-center mb-16"
         >
           <h2 className="font-serif text-3xl md:text-4xl mb-4">Words from our Muses</h2>
-          <p className="text-muted-foreground max-w-md mx-auto">Experience TSDD Eclat through the eyes of the women who wear it.</p>
+          <p className="text-muted-foreground max-w-md mx-auto">Experience Kannan Pattasu Kadai through the eyes of the families who wear it.</p>
         </motion.div>
 
         <div className="relative max-w-4xl mx-auto">

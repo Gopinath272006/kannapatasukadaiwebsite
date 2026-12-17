@@ -1,0 +1,49 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Storefront, orders, invoices, offers, and store settings are managed
+    // exclusively through the authorized backend API using Admin credentials.
+    // Direct client SDK access to these collections is denied.
+    match /products/{docId} {
+      allow read, write: if false;
+    }
+    match /categories/{docId} {
+      allow read, write: if false;
+    }
+    match /brands/{docId} {
+      allow read, write: if false;
+    }
+    match /offers/{docId} {
+      allow read, write: if false;
+    }
+    match /announcements/{docId} {
+      allow read, write: if false;
+    }
+    match /banners/{docId} {
+      allow read, write: if false;
+    }
+    match /testingVideos/{docId} {
+      allow read, write: if false;
+    }
+    match /orders/{docId} {
+      allow read, write: if false;
+    }
+    match /invoices/{docId} {
+      allow read, write: if false;
+    }
+    match /settings/{docId} {
+      allow read, write: if false;
+    }
+
+    // Authenticated users may read and update only their own profile document.
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Default deny for all other paths.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

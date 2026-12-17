@@ -100,7 +100,7 @@ export default function CartDrawer() {
                 <button
                   data-testid="button-checkout"
                   onClick={() => { setIsCartOpen(false); setLocation('/checkout'); }}
-                  className="w-full py-4 bg-[#B47A67] text-white text-sm tracking-widest uppercase hover:bg-[#A86F5C] transition-colors flex items-center justify-center gap-2"
+                  className="w-full py-4 bg-[#7A8F63] text-white text-sm tracking-widest uppercase hover:bg-[#A86F5C] transition-colors flex items-center justify-center gap-2"
                 >
                   <Lock className="w-4 h-4" />
                   Proceed to Checkout
